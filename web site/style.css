@@ -1,0 +1,206 @@
+/* Reset and basics */
+body, html {
+  margin: 0; padding: 0; font-family: Arial, sans-serif;
+}
+a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: inline-block;
+}
+a:hover {
+  background-color: #004080;
+}
+
+/* Menu Bar */
+nav {
+  background-color: #007bff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+}
+
+/* Slideshow */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: 20px auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 8px #ccc;
+}
+.slides {
+  display: none;
+  width: 100%;
+}
+.slides img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+/* Dots */
+.dots {
+  text-align: center;
+  padding: 10px 0;
+  background: #f0f0f0;
+  border-radius: 0 0 8px 8px;
+}
+.dot {
+  cursor: pointer;
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+.dot.active {
+  background-color: #007bff;
+}
+
+/* Main Content */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+main h1 {
+  text-align: center;
+  color: #333;
+}
+main p {
+  line-height: 1.6;
+  color: #555;
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  background-color: #007bff;
+  color: white;
+  padding: 40px 20px 20px 20px;
+}
+.footer-columns {
+  max-width: 1000px;
+  margin: 0 auto 10px auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.footer-column {
+  flex: 1 1 200px;
+}
+.footer-column h4 {
+  border-bottom: 2px solid white;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+}
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Copyright */
+.copyright {
+  background-color: #000;
+  color: #ccc;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+  }
+  .footer-columns {
+    flex-direction: column;
+    gap: 30px;
+  }
+  main p {
+    font-size: 16px;
+  }
+}
+
+/* Login and Create Account pages - form styles */
+.form-container {
+  max-width: 400px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #007bff;
+}
+label {
+  display: block;
+  margin: 15px 0 5px 0;
+  font-weight: bold;
+}
+input[type="text"], input[type="email"], input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0056b3;
+}
+.form-footer-text {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+.form-footer-text a {
+  color: #007bff;
+  text-decoration: none;
+}
+.form-footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Special for Login nav button background */
+nav a.login-btn {
+  margin-left: auto;
+  font-weight: normal;
+  background: #0056b3;
+  border-radius: 4px;
+  padding: 10px 15px;
+}

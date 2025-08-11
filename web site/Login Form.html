@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)http://127.0.0.1:5500/web%20site/index2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="./Login Form_files/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <form class="login-form">
+            <h2>Login</h2>
+            <label for="email">Email address</label>
+           <input type="text" id="email" name="email" placeholder="waheed">
+
+            
+            <label for="password">Password <a href="http://127.0.0.1:5500/web%20site/index2.html#" class="forgot-link">Forgot your password?</a></label>
+            <input type="password" id="password" name="password" placeholder="••••••">
+            
+            <button type="submit" class="btn-signin">Sign in ›</button>
+            <a href="http://127.0.0.1:5500/web%20site/index2.html#" class="create-account">Create account</a>
+        </form>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-section quick-links">
+        <h3>QUICK LINKS</h3>
+        <ul>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">HealthWiki</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">Language Hub</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">Mobile Apps</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">Books</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">About</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">DONATE</a></li>
+        </ul>
+    </div>
+    <div class="footer-section connect">
+        <h3>CONNECT</h3>
+        <p>
+            Get 15% off your next order by signing up for our newsletter. <br>
+            Sign up and check your inbox for a coupon code and our newsletter.
+        </p>
+        <button class="update-btn">Get our Weekly update</button>
+    </div>
+    <div class="footer-section ordering-info">
+        <h3>ORDERING &amp; INFO</h3>
+        <ul>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">styudy</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">like book &amp; Review Copies</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">Books Store FAQs</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">Apply for Free Books</a></li>
+            <li><a href="http://127.0.0.1:5500/web%20site/index2.html#">Contact US</a></li>
+        </ul>
+    </div>
+    <div class="footer-section social-contact">
+        <h3>SOCIAL &amp; CONTACT</h3>
+        <div class="social-icons">
+            <a href="http://127.0.0.1:5500/web%20site/index2.html#"><span>🌐</span></a>
+            <a href="http://127.0.0.1:5500/web%20site/index2.html#"><span>📱</span></a>
+            <a href="http://127.0.0.1:5500/web%20site/index2.html#"><span>🖇️</span></a>
+            <a href="http://127.0.0.1:5500/web%20site/index2.html#"><span>🦋</span></a>
+        </div>
+        <div class="contact-info">
+            <p>kabul afghanistan</p>
+            <p>kart-e-new third street</p>
+            <p>0785389096</p>
+            <p>waheedamirzai43@gamil.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© Copyright - Hesperian Health Guides | Hesperian is a tax exempt 501(c)3 organization | <a href="http://127.0.0.1:5500/web%20site/index2.html#">Privacy Policy</a></p>
+    </div>
+</footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>

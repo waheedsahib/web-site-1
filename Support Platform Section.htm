@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <title>Support Platform Section</title>
+    
+<link rel="stylesheet" href="Support%20Platform%20Section_files/style.css"></head>
+<body>
+    <div class="support-section">
+        <div class="user-badge">
+            <img src="Support%20Platform%20Section_files/IMG-20250331-WA0044.jpg" alt="User 1" class="user-img">
+            <img src="Support%20Platform%20Section_files/WhatsApp%20Image%202025-04-21%20at%2007.12.05_f26b5ced.jpg" alt="User 2" class="user-img">
+            <img src="Support%20Platform%20Section_files/IMG-20250331-WA0044.jpg" alt="User 3" class="user-img">
+            <img src="Support%20Platform%20Section_files/WhatsApp%20Image%202025-04-21%20at%2007.12.05_f26b5ced.jpg" alt="user 4" class="user-img">
+            <span class="active-users">Active user loved our Platform</span>
+        </div>
+        <h1>
+            Enhances decision-making with real-time data <span class="italic">Amirzai</span>
+        </h1>
+        <p class="description">
+          Saves valuable time by automating repetitive tasks and 
+minimizing manual effort.Reduces project turnaround time through 
+streamlined communication and efficient processes.
+
+Maximizes productivity by allowing teams to focus on high-impact work 
+instead of time-consuming routines.
+        </p>
+        <div class="buttons">
+            <button class="get-started">Get Started</button>
+            <button class="learn-more">Learn More</button>
+        </div>
+    </div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Grid Page</title>
+    
+<link rel="stylesheet" href="Blog%20Grid%20Page_files/style.css"></head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="Blog%20Grid%20Page_files/IMG-20250331-WA0053.jpg" alt="Blog 1">
+                <h3>Blog Post Title 1</h3>
+                <p>This is a short excerpt from the first blog post.</p>
+                <button>Read More</button>
+            </div>
+            <div class="blog-card">
+                <img src="Blog%20Grid%20Page_files/IMG-20250331-WA0044.jpg" alt="Blog 2">
+                <h3>Blog Post Title 2</h3>
+                <p>This is a short excerpt from the second blog post.</p>
+                <button>Read More</button>
+            </div>
+            <div class="blog-card">
+                <img src="Blog%20Grid%20Page_files/IMG-20250331-WA0053.jpg" alt="Blog 3">
+                <h3>Blog Post Title 3</h3>
+                <p>This is a short excerpt from the third blog post.</p>
+                <button>Read More</button>
+            </div>
+            <div class="blog-card">
+                <img src="Blog%20Grid%20Page_files/WhatsApp%20Image%202025-04-21%20at%2007.12.05_f26b5ced.jpg" alt="Blog 3">
+                <h3>Blog Post Title 3</h3>
+                <p>This is a short excerpt from the third blog post.</p>
+                <button>Read More</button>
+            </div>
+            <div class="blog-card">
+                <img src="Blog%20Grid%20Page_files/Vector.svg" alt="Blog 4">
+                <h3>Blog Post Title 4</h3>
+                <p>This is a short excerpt from the fourth blog post.</p>
+                <button>Read More</button>
+            </div>
+            <div class="blog-card">
+                <img src="Blog%20Grid%20Page_files/logo-mnc%201.svg" alt="Blog 5">
+                <h3>Blog Post Title 5</h3>
+                <p>This is a short excerpt from the fifth blog post.</p>
+                <button>Read More</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 Your Company. All rights reserved.</p>
+    </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Section</title>
+    <link rel="stylesheet" href="Contact%20Us%20Section_files/style.css">
+    <!-- You can use Font Awesome or similar for icons -->
+    <link rel="stylesheet" href="Contact%20Us%20Section_files/all.min.css">
+</head>
+<body>
+    <section class="contact-cta">
+        <h2>Ready to start learning? Contact us!</h2>
+        <p>
+            Get in touch to begin your journey with our expert-led programs and take<br>
+            the next step towards achieving your goals!
+        </p>
+        <div class="cta-buttons">
+            <a href="#" class="btn"><i class="fa fa-phone"></i> Contact Us</a>
+            <a href="mailto:info@pkaiBootcamp.tech" class="btn btn-secondary"><i class="fa fa-envelope"></i> Send Email</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="Contact%20Us%20Section_files/logo.png" alt="Logo" class="footer-logo">
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Our Address</h4>
+                <p><i class="fa fa-map-marker-alt"></i> kabul afghanistan kart e new</p>
+                <p><i class="fa fa-phone"></i> +93 785 38 90 96</p>
+                <p><i class="fa fa-clock"></i> 08:00 - 9:00</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <p><i class="fa fa-envelope"></i> waheedamirzai43@gmail.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <!-- Add newsletter form here if needed -->
+            </div>
+        </div>
+    </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>

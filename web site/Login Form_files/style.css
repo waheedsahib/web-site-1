@@ -1,0 +1,173 @@
+/* Reset default margins */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+.login-container {
+    width: 420px;      /* Adjust as needed for a wider box */
+    padding: 40px;     /* Increase padding for a taller box */
+    margin: 120px auto; /* Optional: more space from top */
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.login-form h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.login-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #222;
+}
+
+.login-form .forgot-link {
+    float: right;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 14px;
+    color: #222;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    background-color: #e6edfa;
+}
+
+.login-form .btn-signin {
+    background-color: #0067bf;
+    border: none;
+    padding: 10px 24px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 2px;
+}
+
+.login-form .btn-signin:hover {
+    background-color: #004a8a;
+}
+
+.login-form .create-account {
+    float: right;
+    font-weight: 400;
+    font-size: 14px;
+    color: #222;
+    text-decoration: none;
+}
+
+.site-footer {
+    background: #222b3a;
+    color: #fff;
+    padding: 30px 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.footer-section {
+    flex: 1 1 200px;
+    margin: 0 15px 20px 0;
+    min-width: 200px;
+}
+
+.site-footer h3 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li:not(:last-child) {
+    margin-bottom: 9px;
+}
+
+.footer-section ul li a {
+    color: #d4d6da;
+    text-decoration: none;
+    transition: color 0.18s;
+}
+
+.footer-section ul li a:hover {
+    color: #ffd700;
+}
+
+.connect p {
+    margin-bottom: 15px;
+    color: #d4d6da;
+}
+
+.update-btn {
+    background: #f0a500;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.update-btn:hover {
+    background: #cc8500;
+}
+
+.social-icons a {
+    margin-right: 7px;
+    font-size: 22px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.contact-info p {
+    margin: 2px 0;
+    color: #d4d6da;
+}
+
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    color: #b8bfc9;
+    font-size: 13px;
+    margin-top: 15px;
+    padding-top: 18px;
+    border-top: 1px solid #384054;
+}
+
+.footer-bottom a {
+    color: #f0a500;
+    text-decoration: none;
+}
+
+@media (max-width: 980px) {
+    .site-footer {
+        flex-direction: column;
+        padding: 30px 4%;
+    }
+    .footer-section {
+        margin-right: 0;
+        min-width: unset;
+    }
+}
+

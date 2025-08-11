@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/class.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./Document_files/styles.css">
+</head>
+<body>
+  
+
+  <header>
+    <div class="logo">BrandName</div>
+    <nav>
+      <ul>
+        <li><a href="http://127.0.0.1:5500/class.html#">Home</a></li>
+        <li><a href="http://127.0.0.1:5500/class.html#">About</a></li>
+        <li><a href="http://127.0.0.1:5500/class.html#">Services</a></li>
+        <li><a href="http://127.0.0.1:5500/class.html#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Your Next Adventure</h1>
+    <p>Experience cutting-edge designs and smooth functionality.</p>
+    <button class="cta-btn">Get Started</button>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>Responsive Design</h3>
+      <p>Perfectly adapts to any screen size for a seamless experience.</p>
+    </div>
+    <div class="feature">
+      <h3>Modern UI</h3>
+      <p>Clean and intuitive design for enhanced user engagement.</p>
+    </div>
+    <div class="feature">
+      <h3>Fast Loading</h3>
+      <p>Optimized for speed to improve performance and user satisfaction.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2024 BrandName. Designed with <a href="http://127.0.0.1:5500/class.html#">Love</a>.</p>
+  </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+<footer>
+  <div class="footer-container">
+
+    <!-- About Us Section -->
+    <div class="footer-section">
+      <h3>About Us</h3>
+      <p>
+        We are a leading tech company focused on creating innovative
+        solutions to solve complex problems. Our mission is to empower
+        businesses with cutting-edge technologies.
+      </p>
+    </div>
+
+    <!-- Services Section -->
+    <div class="footer-section">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="http://127.0.0.1:5500/class.html#">Software Development</a></li>
+        <li><a href="http://127.0.0.1:5500/class.html#">Cloud Solutions</a></li>
+        <li><a href="http://127.0.0.1:5500/class.html#">Consulting</a></li>
+        <li><a href="http://127.0.0.1:5500/class.html#">Tech Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="footer-section footer-contact">
+      <h3>Contact</h3>
+      <p>Email: contact@techcompany.com</p>
+      <p>Phone: +1 234 567 890</p>
+      <p>Address: 123 Tech Avenue, City, Country</p>
+    </div>
+
+    <!-- Social Media Section -->
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="http://127.0.0.1:5500/class.html#" aria-label="Facebook">F</a>
+        <a href="http://127.0.0.1:5500/class.html#" aria-label="Twitter">T</a>
+        <a href="http://127.0.0.1:5500/class.html#" aria-label="LinkedIn">L</a>
+        <a href="http://127.0.0.1:5500/class.html#" aria-label="Instagram">I</a>
+      </div>
+    </div>
+    <div class="card-container">
+      <div class="card">
+        <img src="./Document_files/FB_IMG_1700826332065.jpg" alt="card image"> 
+        <div class="card-contant">
+          <h3 class="card-title">card title 3</h3>
+          <p class="card-discription">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi dolorum sapiente mollitia cum iusto illum recusandae repudiandae. Distinctio, eveniet? Totam repudiandae dolorum laudantium laboriosam esse exercitationem fugiat sapiente eligendi in!
+
+          </p>
+          <a href="http://127.0.0.1:5500/class.html#" class="card-btn">learn more</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Code inject--></body></html>

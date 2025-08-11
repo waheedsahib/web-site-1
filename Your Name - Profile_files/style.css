@@ -1,0 +1,126 @@
+body {
+    background: #e9e9ff;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-container {
+    background: #fff;
+    max-width: 700px;
+    margin: 30px auto;
+    border: 2px solid #4444aa;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px rgba(80,80,160,0.08);
+    padding: 24px 28px 18px 28px;
+}
+
+header h1 {
+    margin: 0 0 6px 0;
+    font-size: 2.4rem;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.tagline {
+    margin: 0 0 22px 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+nav {
+    margin-bottom: 28px;
+    border-bottom: 1.5px solid #ddd;
+    padding-bottom: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4477cc;
+    font-weight: 500;
+    font-size: 1.13rem;
+    margin-right: 28px;
+    letter-spacing: 1px;
+    transition: color 0.18s;
+}
+
+nav a:hover {
+    color: #222277;
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.main-text {
+    flex: 2 1 0;
+}
+
+.main-text p {
+    margin: 0 0 10px 0;
+    font-size: 1.01rem;
+    color: #222;
+    line-height: 1.5;
+}
+
+.profile-pic {
+    flex: 0 0 120px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.profile-pic img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #e9e9ff;
+    border: 2px solid #ccc;
+    object-fit: cover;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1.5px solid #ddd;
+    padding-top: 10px;
+    font-size: 0.98rem;
+    color: #333;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-col {
+    min-width: 180px;
+}
+
+footer a {
+    color: #4477cc;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    .profile-container {
+        padding: 12px 8px 10px 8px;
+    }
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-text {
+        width: 100%;
+    }
+    .profile-pic {
+        margin-top: 18px;
+    }
+    footer {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
